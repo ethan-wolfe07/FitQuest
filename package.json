@@ -1,0 +1,27 @@
+{
+  "name": "fitquest",
+  "version": "1.0.0",
+  "description": "FitQuest - Gamified Fitness Motivation App (MERN Stack PWA)",
+  "private": true,
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "install-all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "keywords": [
+    "fitness",
+    "gamification",
+    "mern",
+    "pwa",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
